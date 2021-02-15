@@ -6,14 +6,14 @@ The set of questions being filtered always appears to be those SOME_USER or YOUR
 
 Combining these two approaches, with a bit of guesswork, I think the filters are the following:
 
-1: Public questions
-2: Private questions
-3: Skipped questions
-4: Public questions the user considers important
-5-7: Unknown, but seems to act like 9
-8: Explained questions
-9: "Agree" - Public questions, also using your public questions, where you agree with the other user
-10: "Disagree" - Public questions, also using your public questions, where you disagree with the other user
-11: "Find Out" - Public questions, also using your public questions (or rather, its inverse), where you have not answered but the other user has
-12: Unknown, but seems to act like 9
-13: Unknown, but seems to act like 9
+* 1: Public questions
+* 2: Private questions
+* 3: Skipped questions
+* 4: Public questions the user considers important
+* 5-7: Unknown, but seems to act like 9
+* 8: Explained questions
+* 9: "Agree" - Public questions, also using your public questions, where you agree with the other user
+* 10: "Disagree" - Public questions, also using your public questions, where you disagree with the other user
+* 11: "Find Out" - Public questions, also using your public questions (or rather, its inverse), where you have not answered but the other user has
+* 12: Unknown, but seems to act like 9
+* 13: Unknown, but seems to act like 9
